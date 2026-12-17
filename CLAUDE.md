@@ -20,3 +20,5 @@ Ver `PLAN.md` en esta misma carpeta para el plan completo (contexto, decisiones,
 16. Cada cambio se prueba primero en versión de prueba. Se publica sólo cuando Santi aprueba.
 17. Después de cada trabajo, reportar: qué se tocó, cuántos productos, qué quedó sin resolver.
 18. Nunca escribir contraseñas, claves ni tokens en archivos del repositorio.
+19. Al comparar nombres para no duplicar (regla 13), sacar primero el código del proveedor del título (ej. "- Cod ABC123") antes de comparar: si no, dos nombres iguales con código distinto no se detectan como el mismo producto.
+20. Antes de cualquier sincronización con el proveedor, bajar `git pull` de `main` primero: Santi edita productos a mano o corre el chequeo seguido, y si se trabaja con una copia vieja del catálogo se pisa su trabajo.
